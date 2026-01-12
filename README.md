@@ -13,6 +13,9 @@ pinned: false
 
 This project demonstrates how to use **Machine Learning (Random Forest)** and **Generative AI (Grok)** to detect and explain network attacks (specifically DDoS).
 
+## Project Dataset
+(https://huggingface.co/spaces/thestagylad/networkintrusiondetection/blob/main/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv)
+
 ## Live Project Link 
 (https://huggingface.co/spaces/thestagylad/networkintrusiondetection)
 
